@@ -1,0 +1,21 @@
+/vendor/
+node_modules/
+.env
+.env.*
+/storage/*.key
+/storage/logs/
+storage/framework/
+bootstrap/cache/
+
+# IDE
+.vscode/
+.idea/
+connection.php
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+log.txt

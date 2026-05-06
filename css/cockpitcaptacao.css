@@ -1,0 +1,10 @@
+.container-table {
+    border: 1px solid #E1E7EF;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+tbody>tr {
+    cursor: pointer;
+}
